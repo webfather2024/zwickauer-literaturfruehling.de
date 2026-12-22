@@ -1,4 +1,3 @@
 User-agent: *
-Disallow: https://www.zwickauer-literaturfruehling.de/c/
-Disallow: https://www.zwickauer-literaturfruehling.de/protected/
-Sitemap: https://www.zwickauer-literaturfruehling.de/sitemap.xml
+Allow: /
+Sitemap: https://zwickauer-literaturfruehling.de/sitemap.xml
